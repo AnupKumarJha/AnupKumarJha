@@ -1,11 +1,9 @@
-# Hi there 👋
+# Hi, I'm Anup 👋
 
-I'm Anup, a full-stack software engineer from India with a passion for AI and building impactful products.
+I'm the founder of [ByNLabs](https://bynlabs.com). I work with teams to solve business problems, reduce repetitive work and turn useful solutions into products.
 
-- 🔭 Currently working remotely.  
-- 🌱 Exploring Large Language Models and AGI development.  
-- 🚀 Building towards the future of AI and product innovation.  
-- 💻 Skilled in full-stack development: creating end-to-end applications.  
-- 📫 Reach me at [anupjha502@gmail.com](mailto:anupjha502@gmail.com).  
+I care about making useful tools and opportunities accessible to more people, wherever they are.
 
-Let's build something amazing together!
+## Let's talk
+
+Have a business problem you'd like to solve? [Email me](mailto:anupjha502@gmail.com), connect on [LinkedIn](https://www.linkedin.com/in/anupkumar11/), or visit [ByNLabs](https://bynlabs.com).
